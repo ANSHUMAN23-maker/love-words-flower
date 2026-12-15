@@ -1,6 +1,6 @@
-# The Language of Love (`love-words-flower`)
+# Sangita (`love-words-flower`)
 
-A 3D peony-rose made entirely of sentences that mean **"I love you"** in **117 languages**, each rendered in its own script with React Three Fiber and custom GLSL shaders.
+A 3D peony-rose made entirely of the word **"Sangita"**, rendered with React Three Fiber and custom GLSL shaders.
 
 > Based on the guide **Love Words Flower** by **Arpita Tech AI**.
 
